@@ -1,0 +1,1 @@
+export default function ShippingPage() { return <section className="section legal"><p className="eyebrow">Good things take a little time</p><h1>Shipping policy</h1><p>Orders are carefully packed from our kitchen. Delivery timelines and serviceability are confirmed at checkout based on your pincode.</p></section>; }

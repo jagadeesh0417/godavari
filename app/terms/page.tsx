@@ -1,0 +1,1 @@
+export default function TermsPage() { return <section className="section legal"><p className="eyebrow">Our terms</p><h1>Terms & conditions</h1><p>By using this website you agree to provide accurate information and use the service lawfully. Product availability and delivery timelines may vary.</p></section>; }

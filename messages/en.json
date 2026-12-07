@@ -1,0 +1,7 @@
+{
+  "nav": { "home": "Home", "shop": "Shop", "about": "Our story", "contact": "Contact" },
+  "hero": { "eyebrow": "A taste of home, from the Godavari", "title": "Mana Godari Ruchi", "tagline": "Okkasari Thinte Vadhalaru...", "description": "Authentic homemade pickles, podis and sweets made with patience, tradition and a whole lot of love.", "primary": "Explore our menu", "secondary": "Shop now" },
+  "common": { "add": "Add to cart", "details": "View details", "search": "Search", "cart": "Cart", "language": "Language", "from": "From", "whatsapp": "Chat with us", "all": "All products" },
+  "sections": { "categories": "Find your favourite", "bestsellers": "Loved by our family", "story": "A little taste of home", "storyText": "From the kitchens along the Godavari, recipes travel through generations. We make every batch in small quantities, using familiar ingredients and the unhurried methods our grandmothers trusted.", "why": "Why Godarodi Rusulu?", "reviews": "Kind words from our table" },
+  "footer": { "line": "Made slowly. Shared generously.", "links": "Explore", "newsletter": "Join our rasoi", "email": "Your email address", "subscribe": "Subscribe" }
+}

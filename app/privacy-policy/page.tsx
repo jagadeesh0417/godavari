@@ -1,0 +1,1 @@
+export default function PrivacyPage() { return <section className="section legal"><p className="eyebrow">The fine print</p><h1>Privacy policy</h1><p>We only use information you share with us to fulfil orders, answer enquiries and improve your experience. Contact us at hello@godarodirusulu.com for questions.</p></section>; }

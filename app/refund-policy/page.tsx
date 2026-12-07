@@ -1,0 +1,1 @@
+export default function RefundPage() { return <section className="section legal"><p className="eyebrow">If something isn't right</p><h1>Refund policy</h1><p>Please contact us within 48 hours of delivery with your order details and photographs so we can help resolve the issue.</p></section>; }

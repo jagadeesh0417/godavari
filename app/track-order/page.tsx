@@ -1,0 +1,1 @@
+export default function TrackOrderPage() { return <section className="section simple-page"><p className="eyebrow">On its way to you</p><h1>Track your order</h1><form><input placeholder="Order number" /><input placeholder="Phone or email" /><button className="btn btn-green">Find my order</button></form></section>; }
